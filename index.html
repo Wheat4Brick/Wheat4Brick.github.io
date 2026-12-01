@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>David Perez — Technical Product Marketing &amp; GTM Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            obsidian: '#090D16',
+            slateSurface: '#111827',
+            indigoAccent: '#5B46F6',
+            indigoDeep: '#3D2BB8',
+            cyanAccent: '#06B6D4',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Subtle architectural grid pattern for hero & stack sections */
+    .bg-tech-grid {
+      background-size: 40px 40px;
+      background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    }
+    .bg-light-grid {
+      background-size: 36px 36px;
+      background-image: 
+        linear-gradient(to right, rgba(15, 23, 42, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 23, 42, 0.03) 1px, transparent 1px);
+    }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #ffffff !important; color: #0f172a !important; }
+      .print-break { page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-indigo-600 selection:text-white">
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-obsidian/95 backdrop-blur-md border-b border-slate-800/80 text-white no-print">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#overview" class="flex items-center gap-3 group">
+        <span class="w-8 h-8 rounded-lg bg-indigoAccent flex items-center justify-center font-mono font-bold text-sm text-white shadow-md shadow-indigo-500/20 group-hover:bg-indigo-500 transition">
+          DP
+        </span>
+        <div class="flex flex-col">
+          <span class="font-semibold text-sm tracking-tight text-white">David Perez</span>
+          <span class="font-mono text-[11px] text-slate-400">Technical GTM &amp; PMM Portfolio</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#case-studies" class="hover:text-white transition">Case Studies</a>
+        <a href="#architecture" class="hover:text-white transition">Full-Stack GTM</a>
+        <a href="#teleport-fit" class="hover:text-white transition">Teleport Alignment</a>
+        <a href="#credentials" class="hover:text-white transition">Credentials</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button onclick="window.print()" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-700 bg-slate-800/70 hover:bg-slate-800 text-xs font-medium text-slate-200 transition">
+          <svg class="w-3.5 h-3.5 text-cyanAccent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
+          Export PDF
+        </button>
+        <a href="#contact" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-indigoAccent hover:bg-indigo-500 text-xs font-semibold text-white shadow-sm transition">
+          Get in Touch
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="overview" class="relative bg-obsidian text-white bg-tech-grid border-b border-slate-800 overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-b from-indigo-950/25 via-transparent to-obsidian pointer-events-none"></div>
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-16 sm:pt-20 sm:pb-22">
+      
+      <!-- Context Pill -->
+      <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-900/90 border border-indigo-500/40 text-xs font-mono text-indigo-300 mb-6">
+        <span class="w-2 h-2 rounded-full bg-cyanAccent animate-pulse"></span>
+        <span>PRODUCT MARKETING PORTFOLIO // PREPARED FOR TELEPORT</span>
+      </div>
+
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-[1.15] max-w-4xl">
+        Translating Complex Infrastructure, Zero Trust Security &amp; AI Systems into Category Leadership.
+      </h1>
+
+      <p class="mt-5 text-base sm:text-lg text-slate-300 max-w-3xl leading-relaxed">
+        I am a Senior &amp; Principal Product Marketing Leader with 15+ years of experience taking enterprise platforms from bare-metal data center compute to cloud security and automated AI workflows. Known as <span class="text-white font-medium">"an engineer among marketers and a marketer among engineers,"</span> I build the positioning, pricing, and technical enablement that help security and platform teams adopt with confidence.
+      </p>
+
+      <!-- Action Row -->
+      <div class="mt-8 flex flex-wrap items-center gap-3 no-print">
+        <a href="#case-studies" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-indigoAccent hover:bg-indigo-500 text-sm font-semibold text-white shadow-lg shadow-indigo-600/25 transition">
+          Explore Selected Case Studies
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+        </a>
+        <a href="#teleport-fit" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-sm font-semibold text-slate-200 transition">
+          Why Teleport &amp; Infrastructure Identity
+        </a>
+      </div>
+
+      <!-- 4 Key Impact Metrics -->
+      <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-5 hover:border-indigo-500/50 transition">
+          <div class="font-mono text-2xl sm:text-3xl font-bold text-white">$1B+</div>
+          <div class="mt-1 text-xs font-semibold uppercase tracking-wider text-cyanAccent">Incremental Annual Revenue</div>
+          <p class="mt-2 text-xs text-slate-400 leading-relaxed">Driven across Supermicro enterprise SuperServer, NVMe, and data center product lines.</p>
+        </div>
+
+        <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-5 hover:border-indigo-500/50 transition">
+          <div class="font-mono text-2xl sm:text-3xl font-bold text-white">#4 &rarr; #1</div>
+          <div class="mt-1 text-xs font-semibold uppercase tracking-wider text-cyanAccent">Category Leadership</div>
+          <p class="mt-2 text-xs text-slate-400 leading-relaxed">Elevated Progress MOVEit to #1 market share with two consecutive years of record revenue.</p>
+        </div>
+
+        <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-5 hover:border-indigo-500/50 transition">
+          <div class="font-mono text-2xl sm:text-3xl font-bold text-white">30%</div>
+          <div class="mt-1 text-xs font-semibold uppercase tracking-wider text-cyanAccent">Recurring SaaS Transition</div>
+          <p class="mt-2 text-xs text-slate-400 leading-relaxed">Converted annual cloud security sales (VMware Distributed Firewall &amp; Avi WAF) into SaaS.</p>
+        </div>
+
+        <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-5 hover:border-indigo-500/50 transition">
+          <div class="font-mono text-2xl sm:text-3xl font-bold text-white">+25% / +13%</div>
+          <div class="mt-1 text-xs font-semibold uppercase tracking-wider text-cyanAccent">Pipeline &amp; Revenue Beat</div>
+          <p class="mt-2 text-xs text-slate-400 leading-relaxed">Delivered via structured win/loss intelligence, enterprise business cases, and NPI launches.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Case Studies Section -->
+  <section id="case-studies" class="py-16 sm:py-20 bg-slate-50 bg-light-grid border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="font-mono text-xs font-semibold uppercase tracking-wider text-indigoAccent">Track Record &amp; Artifacts</span>
+          <h2 class="mt-1 text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">Selected Go-to-Market Case Studies</h2>
+          <p class="mt-2 text-sm sm:text-base text-slate-600 max-w-2xl">
+            Filter by domain or open any initiative for the full breakdown of buyer personas, technical positioning, and commercial outcomes.
+          </p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="flex flex-wrap gap-2 no-print" id="filter-bar">
+          <button data-filter="all" class="filter-btn active px-3.5 py-2 rounded-lg text-xs font-semibold bg-slate-900 text-white shadow-sm transition">
+            All Work (5)
+          </button>
+          <button data-filter="security" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-slate-300 transition">
+            Cybersecurity &amp; Zero Trust
+          </button>
+          <button data-filter="datacenter" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-slate-300 transition">
+            Data Center, NVMe &amp; Compute
+          </button>
+          <button data-filter="automation" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-slate-300 transition">
+            Automation &amp; AI Workflows
+          </button>
+        </div>
+      </div>
+
+      <!-- Case Study Cards Grid -->
+      <div id="case-study-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- Rendered dynamically by JS for clean modal integration & filtering -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Full-Stack GTM Architecture Section -->
+  <section id="architecture" class="py-16 sm:py-20 bg-white border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-10">
+        <span class="font-mono text-xs font-semibold uppercase tracking-wider text-indigoAccent">Full-Stack Technical Fluency</span>
+        <h2 class="mt-1 text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">Marketing Every Layer of the Enterprise Stack</h2>
+        <p class="mt-2 text-sm sm:text-base text-slate-600">
+          Teleport unifies identity and Zero Trust access across infrastructure, cloud workloads, CI/CD pipelines, and AI agents. Select any architectural layer below to inspect the buyers, technical concepts, and GTM deliverables I have owned at that tier.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Interactive Stack Layers (Left 6 Cols) -->
+        <div class="lg:col-span-6 space-y-3" id="stack-buttons">
+          <button data-layer="layer4" class="stack-btn w-full text-left p-5 rounded-xl border-2 border-indigoAccent bg-indigo-50/50 shadow-sm transition">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-semibold text-indigoAccent">LAYER 04 // WORKLOADS &amp; AI AGENTS</span>
+              <span class="text-xs font-mono px-2 py-0.5 rounded bg-indigo-100 text-indigo-800">Active Focus</span>
+            </div>
+            <div class="mt-1.5 font-bold text-base text-slate-900">AI Orchestration, LLMs &amp; Enterprise Workload Automation</div>
+            <div class="mt-1 text-xs text-slate-600">Redwood Software (Tidal, ActiveBatch) &bull; Independent AI GTM Systems</div>
+          </button>
+
+          <button data-layer="layer3" class="stack-btn w-full text-left p-5 rounded-xl border border-slate-200 bg-slate-50 hover:border-slate-300 transition">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-semibold text-slate-500">LAYER 03 // IDENTITY, GOVERNANCE &amp; ZERO TRUST</span>
+              <span class="text-xs font-mono px-2 py-0.5 rounded bg-slate-200/70 text-slate-700">#4 &rarr; #1 Category Win</span>
+            </div>
+            <div class="mt-1.5 font-bold text-base text-slate-900">Zero Trust Access, Data Governance &amp; Application Security</div>
+            <div class="mt-1 text-xs text-slate-600">Progress MOVEit &bull; VMware Distributed Firewall &amp; Avi WAF &bull; IBM Cyber Certified</div>
+          </button>
+
+          <button data-layer="layer2" class="stack-btn w-full text-left p-5 rounded-xl border border-slate-200 bg-slate-50 hover:border-slate-300 transition">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-semibold text-slate-500">LAYER 02 // CLOUD &amp; HYBRID INFRASTRUCTURE</span>
+              <span class="text-xs font-mono px-2 py-0.5 rounded bg-slate-200/70 text-slate-700">30% SaaS Shift</span>
+            </div>
+            <div class="mt-1.5 font-bold text-base text-slate-900">Multi-Cloud Networking, Load Balancing &amp; Hybrid Deployment</div>
+            <div class="mt-1 text-xs text-slate-600">VMware NSX / Avi Networks &bull; Progress Hybrid Cloud &bull; Redwood Cloud-Native</div>
+          </button>
+
+          <button data-layer="layer1" class="stack-btn w-full text-left p-5 rounded-xl border border-slate-200 bg-slate-50 hover:border-slate-300 transition">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-xs font-semibold text-slate-500">LAYER 01 // SILICON, NVMe &amp; AI COMPUTE</span>
+              <span class="text-xs font-mono px-2 py-0.5 rounded bg-slate-200/70 text-slate-700">$1B+ Growth</span>
+            </div>
+            <div class="mt-1.5 font-bold text-base text-slate-900">Data Center Servers, NVMe Storage, AMD EPYC &amp; AI Inference</div>
+            <div class="mt-1 text-xs text-slate-600">Supermicro (SuperServer, NVMe, AMD) &bull; Penguin Computing AI &bull; Intel</div>
+          </button>
+        </div>
+
+        <!-- Layer Detail Panel (Right 6 Cols) -->
+        <div class="lg:col-span-6 rounded-2xl bg-obsidian text-white p-6 sm:p-8 border border-slate-800 shadow-xl" id="stack-detail-panel">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Strategic Alignment with Teleport -->
+  <section id="teleport-fit" class="py-16 sm:py-20 bg-slate-900 text-white border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="font-mono text-xs font-semibold uppercase tracking-wider text-cyanAccent">Strategic Fit</span>
+        <h2 class="mt-1 text-2xl sm:text-3xl font-bold tracking-tight text-white">Why My Background Maps Directly to Teleport</h2>
+        <p class="mt-2 text-sm sm:text-base text-slate-300">
+          Replacing static credentials and perimeter tools with cryptographic, identity-native Zero Trust requires a product marketer who understands both infrastructure engineering and enterprise governance.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="rounded-2xl bg-slate-800/60 border border-slate-700/80 p-6 flex flex-col justify-between">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-indigoAccent/20 border border-indigo-500/40 flex items-center justify-center font-mono text-sm font-bold text-indigo-300 mb-4">
+              01
+            </div>
+            <h3 class="text-lg font-bold text-white">Credibility with Security &amp; Platform Architects</h3>
+            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+              Platform engineers and CISOs reject surface-level marketing. Having marketed Zero Trust micro-segmentation (VMware Distributed Firewall), application security (Avi WAF), and enterprise data governance (Progress MOVEit), I know how to frame least-privilege access, compliance auditability, and secretless authentication in technical terms buyers trust.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-700/70 font-mono text-xs text-cyanAccent">
+            PROOF: #4 &rarr; #1 Category Leader + IBM Cyber Cert
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-slate-800/60 border border-slate-700/80 p-6 flex flex-col justify-between">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-indigoAccent/20 border border-indigo-500/40 flex items-center justify-center font-mono text-sm font-bold text-indigo-300 mb-4">
+              02
+            </div>
+            <h3 class="text-lg font-bold text-white">Securing Machine Workloads &amp; AI Agents</h3>
+            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+              As enterprises deploy autonomous AI agents and automated pipelines, non-human identities outnumber human users. At Redwood Software (Tidal &amp; ActiveBatch), I positioned API-driven workload orchestration and LLM workflows across hybrid infrastructure—giving me direct fluency in how automated workloads authenticate, execute, and require governance.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-700/70 font-mono text-xs text-cyanAccent">
+            PROOF: $50M ARR Workload &amp; AI Orchestration
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-slate-800/60 border border-slate-700/80 p-6 flex flex-col justify-between">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-indigoAccent/20 border border-indigo-500/40 flex items-center justify-center font-mono text-sm font-bold text-indigo-300 mb-4">
+              03
+            </div>
+            <h3 class="text-lg font-bold text-white">Hands-On Builder + AI-Accelerated PMM Systems</h3>
+            <p class="mt-3 text-sm text-slate-300 leading-relaxed">
+              Forrester Portfolio Marketing certified, I personally write positioning houses, competitive battlecards, pricing/packaging models, and launch narratives—while using Claude, OpenAI, and Gemini workflows to keep competitive intelligence and buyer personas continuously updated rather than trapped in static slide decks.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-700/70 font-mono text-xs text-cyanAccent">
+            PROOF: +25% Pipeline Lift &amp; +13% Revenue Beat
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Credentials & Contact Footer -->
+  <footer id="credentials" class="bg-slate-50 py-14 sm:py-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pb-12 border-b border-slate-200">
+        <!-- Education & Certifications -->
+        <div>
+          <span class="font-mono text-xs font-semibold uppercase tracking-wider text-indigoAccent">Education &amp; Credentials</span>
+          <h3 class="mt-1 text-xl font-bold text-slate-900">Academic &amp; Technical Foundation</h3>
+          <ul class="mt-4 space-y-3 text-sm text-slate-700">
+            <li class="flex items-start gap-2.5">
+              <span class="mt-1 w-1.5 h-1.5 rounded-full bg-indigoAccent shrink-0"></span>
+              <span><strong class="text-slate-900">Master of Business Administration (MBA)</strong> — Brigham Young University</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="mt-1 w-1.5 h-1.5 rounded-full bg-indigoAccent shrink-0"></span>
+              <span><strong class="text-slate-900">Bachelor of Liberal Arts</strong> — Harvard University</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="mt-1 w-1.5 h-1.5 rounded-full bg-cyanAccent shrink-0"></span>
+              <span><strong class="text-slate-900">IBM Cybersecurity Analyst Professional Certificate</strong> (July 2025)</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="mt-1 w-1.5 h-1.5 rounded-full bg-cyanAccent shrink-0"></span>
+              <span><strong class="text-slate-900">Forrester Mastering Portfolio Marketing Certification</strong> (October 2023)</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Direct Contact Card -->
+        <div id="contact" class="rounded-2xl bg-white border border-slate-200 p-6 sm:p-7 shadow-sm">
+          <span class="font-mono text-xs font-semibold uppercase tracking-wider text-indigoAccent">Direct Contact</span>
+          <h3 class="mt-1 text-xl font-bold text-slate-900">David Perez</h3>
+          <p class="mt-1 text-sm text-slate-600">Pacific Time (Remote — Greater Portland / SW Washington)</p>
+
+          <div class="mt-5 space-y-2.5 text-sm">
+            <div class="flex items-center justify-between p-2.5 rounded-lg bg-slate-50 border border-slate-200/80">
+              <span class="font-mono text-xs sm:text-sm text-slate-800" id="email-text">davidjperez@outlook.com</span>
+              <button onclick="copyEmail()" class="px-2.5 py-1 rounded bg-indigoAccent hover:bg-indigo-500 text-white text-xs font-semibold transition no-print">
+                Copy Email
+              </button>
+            </div>
+            <div class="flex flex-wrap items-center gap-4 pt-2 text-xs sm:text-sm font-medium text-slate-700">
+              <a href="tel:4088908527" class="hover:text-indigoAccent transition">408.890.8527</a>
+              <span class="text-slate-300">|</span>
+              <a href="https://linkedin.com/in/djprz" target="_blank" rel="noopener noreferrer" class="text-indigoAccent hover:underline">linkedin.com/in/djprz &nearr;</a>
+            </div>
+          </div>
+          <div id="copy-toast" class="hidden mt-3 text-xs font-medium text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-lg px-3 py-1.5">
+            Email copied to clipboard.
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-2">
+        <span>David Perez &mdash; Product Marketing &amp; Technical Go-to-Market Portfolio</span>
+        <span class="font-mono">Prepared for Teleport &bull; 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Case Study Deep-Dive Modal -->
+  <div id="case-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/75 backdrop-blur-sm p-4 overflow-y-auto no-print">
+    <div class="relative w-full max-w-2xl rounded-2xl bg-white border border-slate-200 shadow-2xl overflow-hidden my-8">
+      <div class="bg-obsidian text-white px-6 py-5 flex items-start justify-between gap-4 border-b border-slate-800">
+        <div>
+          <div id="modal-tag" class="font-mono text-xs text-cyanAccent uppercase tracking-wider"></div>
+          <h3 id="modal-title" class="mt-1 text-xl font-bold text-white"></h3>
+          <div id="modal-subtitle" class="mt-0.5 text-xs text-slate-400"></div>
+        </div>
+        <button onclick="closeModal()" class="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition" aria-label="Close modal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="p-6 space-y-5 text-sm text-slate-700 max-h-[75vh] overflow-y-auto">
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3" id="modal-metrics"></div>
+
+        <div>
+          <h4 class="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500">01 // Market Context &amp; Challenge</h4>
+          <p id="modal-situation" class="mt-1.5 leading-relaxed text-slate-700"></p>
+        </div>
+
+        <div>
+          <h4 class="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500">02 // Positioning &amp; GTM Execution</h4>
+          <ul id="modal-actions" class="mt-1.5 space-y-2 leading-relaxed text-slate-700"></ul>
+        </div>
+
+        <div class="rounded-xl bg-indigo-50/70 border border-indigo-100 p-4">
+          <h4 class="font-mono text-xs font-semibold uppercase tracking-wider text-indigoAccent">03 // Technical Buyer &amp; Commercial Impact</h4>
+          <p id="modal-impact" class="mt-1.5 leading-relaxed text-slate-800 font-medium"></p>
+        </div>
+      </div>
+
+      <div class="bg-slate-50 px-6 py-3.5 border-t border-slate-200 flex justify-end">
+        <button onclick="closeModal()" class="px-4 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-xs font-semibold text-white transition">
+          Close Case Study
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Case Study Data Store
+    const caseStudies = [
+      {
+        id: 'progress',
+        category: 'security',
+        categoryLabel: 'Cybersecurity & Data Governance',
+        company: 'Progress Software',
+        product: 'MOVEit Managed File Transfer (MFT)',
+        period: '2021 – 2023',
+        headline: 'Elevating MOVEit from #4 to #1 Category Leadership Across Regulated Enterprises',
+        summary: 'Repositioned a mature enterprise file transfer platform around Zero Trust data governance, compliance, and hybrid cloud deployment—delivering two consecutive years of record revenue.',
+        metrics: [
+          { value: '#4 → #1', label: 'Category Rank' },
+          { value: '+25%', label: 'Sales Pipeline Lift' },
+          { value: '+13%', label: 'Revenue Overperformance' }
+        ],
+        situation: 'MOVEit Managed File Transfer sat at #4 in a crowded market, facing pressure from cloud-native file-sharing tools despite superior security, auditability, and compliance controls required by financial services, healthcare, and government buyers.',
+        actions: [
+          'Conducted structured win/loss interviews and customer discovery to isolate why regulated enterprises chose MOVEit over lightweight cloud alternatives.',
+          'Rebuilt the global positioning house and pricing/packaging tiers around end-to-end data governance, encryption, access controls, and hybrid SaaS/on-prem deployment.',
+          'Translated win/loss insights into quantifiable ROI business cases that directly influenced product roadmap priorities and armed AEs against price discounting.',
+          'Standardized New Product Introduction (NPI) launch workflows across Sales, Demand Gen, and Field Marketing globally.'
+        ],
+        impact: 'Drove MOVEit from #4 to #1 in its category, achieved two consecutive years of record revenue across SaaS, cloud, and on-prem deployments, lifted pipeline by 25%, and beat revenue targets by 13%.'
+      },
+      {
+        id: 'vmware',
+        category: 'security',
+        categoryLabel: 'Zero Trust & Cloud Network Security',
+        company: 'VMware',
+        product: 'Distributed Firewall & Avi Networks Advanced Load Balancer (WAF)',
+        period: '2020',
+        headline: 'Scaling Zero Trust Micro-Segmentation & Cloud Application Security to Recurring SaaS',
+        summary: 'Directed GTM strategy, technical buyer messaging, and global channel enablement for VMware’s software-defined firewall and Avi Networks WAF portfolio.',
+        metrics: [
+          { value: '30%', label: 'Sales Shifted to SaaS' },
+          { value: 'Zero Trust', label: 'East-West Security' },
+          { value: 'Global', label: 'Sales & Partner GTM' }
+        ],
+        situation: 'Enterprise security and network architects needed consistent Zero Trust policy enforcement and Web Application Firewall (WAF) protection across multi-cloud and virtualized workloads without hardware appliance bottlenecks.',
+        actions: [
+          'Crafted technical positioning and architectural messaging for VMware Distributed Firewall (internal east-west micro-segmentation) and Avi Networks Advanced Load Balancer / WAF.',
+          'Built global B2B sales and channel partner enablement playbooks designed to move field sellers from perpetual hardware-style deals to recurring SaaS subscriptions.',
+          'Aligned security buyer narratives with CISO and network architecture priorities around automated policy enforcement and multi-cloud visibility.'
+        ],
+        impact: 'Enabled global field and partner teams to transition 30% of annual sales into a recurring SaaS revenue model while accelerating multi-cloud security adoption.'
+      },
+      {
+        id: 'supermicro',
+        category: 'datacenter',
+        categoryLabel: 'Data Center, NVMe & AMD Partnership',
+        company: 'Supermicro',
+        product: 'SuperServer, Enterprise NVMe Lines & AMD / Intel Co-Marketing',
+        period: '2014 – 2019',
+        headline: 'Driving $1B in Incremental Annual Growth Across SuperServer, NVMe & AMD Architectures',
+        summary: 'Modernized enterprise B2B product marketing across flagship SuperServer compute lines, high-density NVMe storage, and strategic AMD EPYC / Intel partner ecosystems.',
+        metrics: [
+          { value: '$1B+', label: 'Incremental Annual Rev' },
+          { value: '+25%', label: 'Sales Pipeline Lift' },
+          { value: '$5M', label: 'Partner Co-Marketing' }
+        ],
+        situation: 'Hyperscale and enterprise data center buyers were rapidly shifting toward high-density compute, all-flash NVMe storage architectures, and next-generation multi-core processors—requiring Supermicro to evolve from component-level specs to solution-level enterprise GTM.',
+        actions: [
+          'Led enterprise product marketing and GTM modernization across flagship SuperServer lines and high-performance NVMe storage platforms for cloud, HPC, and data center workloads.',
+          'Directed strategic joint GTM and partner co-marketing programs with AMD (launching AMD EPYC-based server architectures) alongside $5M in Intel Inside and Intel MDF programs.',
+          'Reported directly to the CEO and VP of Marketing to align technical product launches, TCO benchmarks, and global channel enablement.'
+        ],
+        impact: 'Helped drive $1B in incremental annual revenue growth and a 25% lift in enterprise sales pipeline while establishing Supermicro as a premier platform partner for AMD and Intel data center rollouts.'
+      },
+      {
+        id: 'redwood',
+        category: 'automation',
+        categoryLabel: 'Enterprise Automation & AI Orchestration',
+        company: 'Redwood Software',
+        product: 'Tidal & ActiveBatch ($50M ARR Portfolio)',
+        period: '2024 – 2025',
+        headline: 'Positioning Cloud-Native Workload Automation & LLM Orchestration for IT Ops',
+        summary: 'Owned portfolio positioning, cloud launch execution, pricing/packaging overhaul, and generative AI integration strategy across Tidal and ActiveBatch.',
+        metrics: [
+          { value: '$50M', label: 'ARR Portfolio Owned' },
+          { value: 'SaaS + Hybrid', label: 'Cloud-Native GTM' },
+          { value: 'LLM + API', label: 'AI Orchestration Plays' }
+        ],
+        situation: 'IT operations, DevOps, and enterprise architecture teams managing complex cross-platform workflows needed modern cloud-native orchestration and clear governance as generative AI and API-driven automation entered production.',
+        actions: [
+          'Owned end-to-end product marketing for the $50M ARR ActiveBatch and Tidal workload automation portfolio, leading GTM execution for cloud-native releases and enterprise integrations.',
+          'Evaluated LLM platforms (OpenAI, Gemini) and API-driven orchestration patterns to define how generative AI safely intersects with enterprise workload automation.',
+          'Overhauled competitive battlecards and SaaS/hybrid pricing and packaging frameworks to clarify expansion paths for IT Ops and DevOps decision-makers.'
+        ],
+        impact: 'Equipped enterprise sellers with clear cloud migration narratives, defensible packaging tiers, and forward-looking AI automation positioning across a $50M ARR software portfolio.'
+      },
+      {
+        id: 'penguin-intel',
+        category: 'datacenter',
+        categoryLabel: 'AI Inference Compute & Silicon Foundations',
+        company: 'Penguin Computing & Intel',
+        product: 'Enterprise AI Inference Platform & Intel Silicon/Services Systems',
+        period: '2008 – 2020',
+        headline: 'Launching Enterprise AI Inference Infrastructure & Managing $50M Silicon Systems',
+        summary: 'Led GTM positioning for Penguin Computing’s enterprise AI Inference launch following six years in engineering and IT finance at Intel.',
+        metrics: [
+          { value: 'AI Inference', label: 'Enterprise GTM Launch' },
+          { value: '$50M', label: 'Intel IT Capital Budget' },
+          { value: 'Silicon → Cloud', label: 'Technical Pedigree' }
+        ],
+        situation: 'Enterprises moving AI models from experimental lab clusters into production required turnkey, high-throughput inference infrastructure—and a GTM narrative that bridged data science performance with IT operational reliability.',
+        actions: [
+          'Led GTM positioning, technical messaging, and launch execution for Penguin Computing’s AI Inference platform, translating GPU/compute architecture into enterprise deployment outcomes.',
+          'Built targeted technical content and pipeline-acceleration campaigns for high-growth infrastructure clients.',
+          'Earlier at Intel Corporation (Silicon, Software, and Services Group), led Intel’s first deployment of SAP BPC EPM finance software and managed $50M in annual IT capital and expense budgets.'
+        ],
+        impact: 'Accelerated enterprise adoption of Penguin Computing’s AI inference infrastructure and established the deep engineering-plus-finance foundation behind every GTM role since.'
+      }
+    ];
+
+    // Full-Stack Architecture Data Store
+    const stackLayers = {
+      layer4: {
+        badge: 'LAYER 04 // WORKLOADS & AI AGENTS',
+        title: 'AI Orchestration, LLMs & Automated Workloads',
+        relevance: 'Direct Alignment with Teleport Agentic AI & Machine Identity',
+        description: 'Modern enterprises run automated CI/CD pipelines, workload orchestrators, and autonomous AI agents that require scoped, auditable access to APIs, databases, and infrastructure without hardcoded secrets.',
+        personas: ['VP of Platform Engineering', 'Head of AI / ML Infrastructure', 'IT Operations & DevOps Leads'],
+        artifacts: [
+          'LLM & API orchestration positioning for Tidal and ActiveBatch ($50M ARR portfolio)',
+          'AI-powered PMM operating systems (Claude, OpenAI, Gemini) for living battlecards & TAM modeling',
+          'Forrester-based product-market fit diagnostics and technical buyer narratives'
+        ]
+      },
+      layer3: {
+        badge: 'LAYER 03 // IDENTITY, GOVERNANCE & ZERO TRUST',
+        title: 'Zero Trust Access, Data Governance & Application Security',
+        relevance: 'Direct Alignment with Teleport Zero Trust & Cryptographic Access',
+        description: 'Security and compliance leaders block infrastructure adoption until identity verification, least-privilege policy enforcement, and audit trails are proven across hybrid environments.',
+        personas: ['CISO & Security Architects', 'IAM / Zero Trust Engineering Leads', 'Risk & Compliance Officers'],
+        artifacts: [
+          'Global positioning & pricing that elevated Progress MOVEit from #4 to #1 in regulated enterprises',
+          'Zero Trust micro-segmentation & WAF GTM for VMware Distributed Firewall and Avi Networks',
+          'IBM Cybersecurity Analyst Professional Certificate (2025)'
+        ]
+      },
+      layer2: {
+        badge: 'LAYER 02 // CLOUD & HYBRID INFRASTRUCTURE',
+        title: 'Multi-Cloud Networking, Load Balancing & Hybrid SaaS',
+        relevance: 'Direct Alignment with Teleport Multi-Cloud & Kubernetes Access',
+        description: 'Enterprises operate across AWS, GCP, Azure, Kubernetes clusters, and on-prem data centers simultaneously—demanding unified access and consistent cloud-native packaging.',
+        personas: ['Cloud Infrastructure Architects', 'SRE & Kubernetes Platform Teams', 'Channel & Cloud Alliances'],
+        artifacts: [
+          'Global sales & partner enablement shifting 30% of VMware security sales to recurring SaaS',
+          'Cloud-native launch execution for Redwood Software’s hybrid automation suite',
+          'Cross-functional NPI launch workflows spanning Sales, Demand Gen, and Field Marketing'
+        ]
+      },
+      layer1: {
+        badge: 'LAYER 01 // SILICON, NVMe & AI COMPUTE',
+        title: 'Data Center Servers, NVMe Storage, AMD EPYC & AI Inference',
+        relevance: 'Direct Alignment with Teleport SSH, Server & GPU Cluster Access',
+        description: 'Every cloud and AI workload ultimately runs on physical servers, high-speed NVMe storage, and GPU clusters that infrastructure teams must provision and secure at scale.',
+        personas: ['Data Center & HPC Architects', 'Infrastructure Engineering VPs', 'OEM / Silicon Alliance Partners'],
+        artifacts: [
+          '$1B+ incremental annual revenue growth across Supermicro SuperServer and NVMe lines',
+          'Strategic AMD EPYC server co-marketing & $5M Intel Inside / MDF GTM programs',
+          'Enterprise AI Inference launch messaging at Penguin Computing + Intel engineering roots'
+        ]
+      }
+    };
+
+    // Render Case Study Cards
+    function renderCaseStudies(filter = 'all') {
+      const grid = document.getElementById('case-study-grid');
+      const filtered = filter === 'all' ? caseStudies : caseStudies.filter(c => c.category === filter);
+
+      grid.innerHTML = filtered.map(study => `
+        <article class="print-break rounded-2xl bg-white border border-slate-200 p-6 sm:p-7 shadow-sm hover:shadow-md hover:border-indigo-300 transition flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="inline-flex items-center px-2.5 py-1 rounded-md bg-indigo-50 text-indigoAccent font-mono text-[11px] font-semibold">
+                ${study.categoryLabel}
+              </span>
+              <span class="font-mono text-xs text-slate-400">${study.company} &bull; ${study.period}</span>
+            </div>
+
+            <h3 class="text-lg sm:text-xl font-bold text-slate-900 leading-snug">
+              ${study.headline}
+            </h3>
+            <div class="mt-1 font-mono text-xs font-medium text-slate-500">
+              Platform: ${study.product}
+            </div>
+
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+              ${study.summary}
+            </p>
+
+            <!-- Mini Metric Strip -->
+            <div class="mt-5 grid grid-cols-3 gap-2 pt-4 border-t border-slate-100">
+              ${study.metrics.map(m => `
+                <div class="rounded-lg bg-slate-50 px-3 py-2 border border-slate-200/60">
+                  <div class="font-mono text-sm sm:text-base font-bold text-slate-900">${m.value}</div>
+                  <div class="text-[11px] text-slate-500 leading-tight mt-0.5">${m.label}</div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between no-print">
+            <span class="text-xs text-slate-400 font-mono">Situation &bull; Positioning &bull; Impact</span>
+            <button onclick="openModal('${study.id}')" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-900 hover:bg-indigoAccent text-white text-xs font-semibold transition">
+              View GTM Breakdown
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // Filter Button Logic
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.classList.remove('bg-slate-900', 'text-white', 'shadow-sm');
+          b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+        });
+        btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+        btn.classList.add('bg-slate-900', 'text-white', 'shadow-sm');
+        renderCaseStudies(btn.dataset.filter);
+      });
+    });
+
+    // Stack Architecture Interactive Logic
+    function renderStackLayer(layerKey) {
+      const data = stackLayers[layerKey];
+      const panel = document.getElementById('stack-detail-panel');
+      panel.innerHTML = `
+        <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-indigo-500/20 border border-indigo-400/30 font-mono text-[11px] text-indigo-300">
+          ${data.badge}
+        </div>
+        <h3 class="mt-3 text-xl sm:text-2xl font-bold text-white">${data.title}</h3>
+        <div class="mt-1 font-mono text-xs text-cyanAccent">${data.relevance}</div>
+        <p class="mt-4 text-sm text-slate-300 leading-relaxed">${data.description}</p>
+
+        <div class="mt-6 pt-5 border-t border-slate-800">
+          <div class="font-mono text-xs uppercase tracking-wider text-slate-400 mb-2.5">Target Technical &amp; Economic Buyers</div>
+          <div class="flex flex-wrap gap-2">
+            ${data.personas.map(p => `
+              <span class="px-2.5 py-1 rounded-md bg-slate-800 border border-slate-700 text-xs text-slate-200 font-medium">${p}</span>
+            `).join('')}
+          </div>
+        </div>
+
+        <div class="mt-6 pt-5 border-t border-slate-800">
+          <div class="font-mono text-xs uppercase tracking-wider text-slate-400 mb-2.5">Key GTM Deliverables &amp; Proof Points</div>
+          <ul class="space-y-2 text-sm text-slate-300">
+            ${data.artifacts.map(a => `
+              <li class="flex items-start gap-2.5">
+                <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-cyanAccent shrink-0"></span>
+                <span>${a}</span>
+              </li>
+            `).join('')}
+          </ul>
+        </div>
+      `;
+    }
+
+    document.querySelectorAll('.stack-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.stack-btn').forEach(b => {
+          b.classList.remove('border-2', 'border-indigoAccent', 'bg-indigo-50/50', 'shadow-sm');
+          b.classList.add('border', 'border-slate-200', 'bg-slate-50');
+          b.querySelector('span').classList.remove('text-indigoAccent');
+          b.querySelector('span').classList.add('text-slate-500');
+        });
+        btn.classList.remove('border', 'border-slate-200', 'bg-slate-50');
+        btn.classList.add('border-2', 'border-indigoAccent', 'bg-indigo-50/50', 'shadow-sm');
+        btn.querySelector('span').classList.remove('text-slate-500');
+        btn.querySelector('span').classList.add('text-indigoAccent');
+        renderStackLayer(btn.dataset.layer);
+      });
+    });
+
+    // Modal Controls
+    function openModal(studyId) {
+      const study = caseStudies.find(s => s.id === studyId);
+      if (!study) return;
+
+      document.getElementById('modal-tag').textContent = `${study.company} // ${study.categoryLabel}`;
+      document.getElementById('modal-title').textContent = study.headline;
+      document.getElementById('modal-subtitle').textContent = `${study.product} (${study.period})`;
+
+      document.getElementById('modal-metrics').innerHTML = study.metrics.map(m => `
+        <div class="rounded-xl bg-slate-50 border border-slate-200 p-3">
+          <div class="font-mono text-base font-bold text-slate-900">${m.value}</div>
+          <div class="text-xs text-slate-500 mt-0.5">${m.label}</div>
+        </div>
+      `).join('');
+
+      document.getElementById('modal-situation').textContent = study.situation;
+      document.getElementById('modal-actions').innerHTML = study.actions.map(act => `
+        <li class="flex items-start gap-2.5">
+          <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-indigoAccent shrink-0"></span>
+          <span>${act}</span>
+        </li>
+      `).join('');
+      document.getElementById('modal-impact').textContent = study.impact;
+
+      const modal = document.getElementById('case-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('case-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // Close modal on backdrop click or Escape key
+    document.getElementById('case-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'case-modal') closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    // Copy Email Helper (iFrame-safe fallback)
+    function copyEmail() {
+      const email = 'davidjperez@outlook.com';
+      const textarea = document.createElement('textarea');
+      textarea.value = email;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        const toast = document.getElementById('copy-toast');
+        toast.classList.remove('hidden');
+        setTimeout(() => toast.classList.add('hidden'), 3000);
+      } catch (err) {
+        console.error('Copy failed', err);
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // Initialize default views
+    renderCaseStudies('all');
+    renderStackLayer('layer4');
+  </script>
+</body>
+</html>
